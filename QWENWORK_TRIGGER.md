@@ -1,0 +1,1 @@
+trigger: register github actions
